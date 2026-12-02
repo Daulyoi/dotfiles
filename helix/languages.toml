@@ -1,0 +1,15 @@
+[language-server.yaml-language-server.config.yaml]
+# Schema version used for Kubernetes files. Matches the installed kubectl (v1.37.2).
+kubernetesVersion = "v1.37.0"
+schemaStore.enable = true # docker-compose, GitHub/GitLab CI, kustomize, ansible, ...
+kubernetesCRDStore.enable = true # schemas for CRDs (cert-manager, argo, ...)
+
+[language-server.yaml-language-server.config.yaml.schemas]
+# The "kubernetes" id makes the server pick the schema by apiVersion/kind,
+# and fall back to the CRD catalog for custom resources.
+kubernetes = [
+  "k8s/**/*.{yaml,yml}",
+  "kubernetes/**/*.{yaml,yml}",
+  "manifests/**/*.{yaml,yml}",
+  "deploy/**/*.{yaml,yml}",
+]

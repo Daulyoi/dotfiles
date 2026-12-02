@@ -26,3 +26,4 @@ starship init fish | source
 # opencode
 fish_add_path /home/daul/.opencode/bin
 set -Ux LIBVIRT_DEFAULT_URI 'qemu:///system'
+zoxide init fish | source

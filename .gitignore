@@ -18,3 +18,10 @@
 /zshrc/*
 chromium-flags.conf
 edge-flags.conf
+
+# runtime artifacts
+/tmux/plugins/
+/herdr/*.log
+/herdr/*.sock*
+/herdr/session.json
+/herdr/session-snapshots/
