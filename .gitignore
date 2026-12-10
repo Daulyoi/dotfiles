@@ -25,3 +25,6 @@ edge-flags.conf
 /herdr/*.sock*
 /herdr/session.json
 /herdr/session-snapshots/
+/micro/backups/
+/micro/buffers/
+/micro/plug/
